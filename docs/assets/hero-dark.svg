@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Cellar: a spreadsheet engine in plain Java. Changing the price recalculates revenue, margin and status in order.">
+<title>Cellar: a spreadsheet engine in plain Java. Changing the price recalculates revenue, margin and status in order.</title>
+<style>
+@keyframes fxOld { 0% { opacity: 1; } 11% { opacity: 1; } 11.5% { opacity: 0; } 90% { opacity: 0; } 91% { opacity: 1; } 100% { opacity: 1; } }
+@keyframes fxNew { 0% { opacity: 0; } 11.5% { opacity: 0; } 11.6% { opacity: 1; } 90% { opacity: 1; } 91% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes fxType { 0% { transform: translateX(0px); } 13% { transform: translateX(0px); } 13.01% { transform: translateX(9px); } 15.5% { transform: translateX(9px); } 15.51% { transform: translateX(17px); } 18% { transform: translateX(17px); } 18.01% { transform: translateX(27px); } 100% { transform: translateX(27px); } }
+@keyframes caret { 0% { opacity: 0; } 11.5% { opacity: 0; } 11.6% { opacity: 1; } 14% { opacity: 1; } 14.5% { opacity: 0.2; } 15% { opacity: 1; } 20.5% { opacity: 1; } 21% { opacity: 0; } 100% { opacity: 0; } }
+.fx-old { animation: fxOld 10s infinite; } .fx-new { animation: fxNew 10s infinite; }
+.fx-cover { animation: fxType 10s infinite steps(1); } .caret { animation: caret 10s infinite, fxType 10s infinite steps(1); }
+@keyframes flash0 { 0% { opacity: 0; } 21.9% { opacity: 0; } 22% { opacity: 1; } 31% { opacity: 0; } 100% { opacity: 0; } }
+.flash0 { animation: flash0 10s infinite ease-out; }
+@keyframes old0 { 0% { opacity: 1; } 21.8% { opacity: 1; } 22% { opacity: 0; } 90% { opacity: 0; } 91.5% { opacity: 1; } 100% { opacity: 1; } }
+@keyframes new0 { 0% { opacity: 0; } 21.8% { opacity: 0; } 22% { opacity: 1; } 90% { opacity: 1; } 91.5% { opacity: 0; } 100% { opacity: 0; } }
+.old0 { animation: old0 10s infinite; } .new0 { animation: new0 10s infinite; }
+@keyframes flash2 { 0% { opacity: 0; } 26.9% { opacity: 0; } 27% { opacity: 1; } 36% { opacity: 0; } 100% { opacity: 0; } }
+.flash2 { animation: flash2 10s infinite ease-out; }
+@keyframes old2 { 0% { opacity: 1; } 26.8% { opacity: 1; } 27% { opacity: 0; } 90% { opacity: 0; } 91.5% { opacity: 1; } 100% { opacity: 1; } }
+@keyframes new2 { 0% { opacity: 0; } 26.8% { opacity: 0; } 27% { opacity: 1; } 90% { opacity: 1; } 91.5% { opacity: 0; } 100% { opacity: 0; } }
+.old2 { animation: old2 10s infinite; } .new2 { animation: new2 10s infinite; }
+@keyframes flash4 { 0% { opacity: 0; } 31.9% { opacity: 0; } 32% { opacity: 1; } 41% { opacity: 0; } 100% { opacity: 0; } }
+.flash4 { animation: flash4 10s infinite ease-out; }
+@keyframes old4 { 0% { opacity: 1; } 31.8% { opacity: 1; } 32% { opacity: 0; } 90% { opacity: 0; } 91.5% { opacity: 1; } 100% { opacity: 1; } }
+@keyframes new4 { 0% { opacity: 0; } 31.8% { opacity: 0; } 32% { opacity: 1; } 90% { opacity: 1; } 91.5% { opacity: 0; } 100% { opacity: 0; } }
+.old4 { animation: old4 10s infinite; } .new4 { animation: new4 10s infinite; }
+@keyframes flash5 { 0% { opacity: 0; } 36.9% { opacity: 0; } 37% { opacity: 1; } 46% { opacity: 0; } 100% { opacity: 0; } }
+.flash5 { animation: flash5 10s infinite ease-out; }
+@keyframes old5 { 0% { opacity: 1; } 36.8% { opacity: 1; } 37% { opacity: 0; } 90% { opacity: 0; } 91.5% { opacity: 1; } 100% { opacity: 1; } }
+@keyframes new5 { 0% { opacity: 0; } 36.8% { opacity: 0; } 37% { opacity: 1; } 90% { opacity: 1; } 91.5% { opacity: 0; } 100% { opacity: 0; } }
+.old5 { animation: old5 10s infinite; } .new5 { animation: new5 10s infinite; }
+@keyframes arc0 { 0% { stroke-dashoffset: 1; } 21.9% { stroke-dashoffset: 1; } 24.5% { stroke-dashoffset: 0; } 88% { stroke-dashoffset: 0; } 88.01% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 1; } }
+@keyframes vis0 { 0% { opacity: 0; } 21.9% { opacity: 0; } 22% { opacity: 1; } 86% { opacity: 1; } 89% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes head0 { 0% { opacity: 0; } 24.4% { opacity: 0; } 24.5% { opacity: 1; } 86% { opacity: 1; } 89% { opacity: 0; } 100% { opacity: 0; } }
+.arc0 { stroke-dasharray: 1; animation: arc0 10s infinite ease-out, vis0 10s infinite; } .dot0 { animation: vis0 10s infinite; } .head0 { animation: head0 10s infinite; }
+@keyframes arc2 { 0% { stroke-dashoffset: 1; } 26.9% { stroke-dashoffset: 1; } 29.5% { stroke-dashoffset: 0; } 88% { stroke-dashoffset: 0; } 88.01% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 1; } }
+@keyframes vis2 { 0% { opacity: 0; } 26.9% { opacity: 0; } 27% { opacity: 1; } 86% { opacity: 1; } 89% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes head2 { 0% { opacity: 0; } 29.4% { opacity: 0; } 29.5% { opacity: 1; } 86% { opacity: 1; } 89% { opacity: 0; } 100% { opacity: 0; } }
+.arc2 { stroke-dasharray: 1; animation: arc2 10s infinite ease-out, vis2 10s infinite; } .dot2 { animation: vis2 10s infinite; } .head2 { animation: head2 10s infinite; }
+@keyframes arc4 { 0% { stroke-dashoffset: 1; } 31.9% { stroke-dashoffset: 1; } 34.5% { stroke-dashoffset: 0; } 88% { stroke-dashoffset: 0; } 88.01% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 1; } }
+@keyframes vis4 { 0% { opacity: 0; } 31.9% { opacity: 0; } 32% { opacity: 1; } 86% { opacity: 1; } 89% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes head4 { 0% { opacity: 0; } 34.4% { opacity: 0; } 34.5% { opacity: 1; } 86% { opacity: 1; } 89% { opacity: 0; } 100% { opacity: 0; } }
+.arc4 { stroke-dasharray: 1; animation: arc4 10s infinite ease-out, vis4 10s infinite; } .dot4 { animation: vis4 10s infinite; } .head4 { animation: head4 10s infinite; }
+@keyframes status { 0% { opacity: 0; } 38% { opacity: 0; } 39.5% { opacity: 1; } 88% { opacity: 1; } 90% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes statusIdle { 0% { opacity: 1; } 38% { opacity: 1; } 38.5% { opacity: 0; } 90% { opacity: 0; } 91% { opacity: 1; } 100% { opacity: 1; } }
+.status { animation: status 10s infinite; } .status-idle { animation: statusIdle 10s infinite; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs><linearGradient id="fadeL" x1="0" x2="1"><stop offset="0" stop-color="#141413"/><stop offset="1" stop-color="#141413" stop-opacity="0"/></linearGradient></defs>
+<rect width="1200" height="440" rx="18" fill="#141413"/>
+<line x1="600" y1="40" x2="1200" y2="40" stroke="#3a3833" stroke-opacity=".45" stroke-width="1"/>
+<line x1="600" y1="66" x2="1200" y2="66" stroke="#3a3833" stroke-opacity=".45" stroke-width="1"/>
+<line x1="600" y1="92" x2="1200" y2="92" stroke="#3a3833" stroke-opacity=".45" stroke-width="1"/>
+<line x1="600" y1="118" x2="1200" y2="118" stroke="#3a3833" stroke-opacity=".45" stroke-width="1"/>
+<line x1="600" y1="144" x2="1200" y2="144" stroke="#3a3833" stroke-opacity=".45" stroke-width="1"/>
+<line x1="600" y1="170" x2="1200" y2="170" stroke="#3a3833" stroke-opacity=".45" stroke-width="1"/>
+<line x1="600" y1="196" x2="1200" y2="196" stroke="#3a3833" stroke-opacity=".45" stroke-width="1"/>
+<line x1="600" y1="222" x2="1200" y2="222" stroke="#3a3833" stroke-opacity=".45" stroke-width="1"/>
+<line x1="600" y1="248" x2="1200" y2="248" stroke="#3a3833" stroke-opacity=".45" stroke-width="1"/>
+<line x1="600" y1="274" x2="1200" y2="274" stroke="#3a3833" stroke-opacity=".45" stroke-width="1"/>
+<line x1="600" y1="300" x2="1200" y2="300" stroke="#3a3833" stroke-opacity=".45" stroke-width="1"/>
+<line x1="600" y1="326" x2="1200" y2="326" stroke="#3a3833" stroke-opacity=".45" stroke-width="1"/>
+<line x1="600" y1="352" x2="1200" y2="352" stroke="#3a3833" stroke-opacity=".45" stroke-width="1"/>
+<line x1="600" y1="378" x2="1200" y2="378" stroke="#3a3833" stroke-opacity=".45" stroke-width="1"/>
+<line x1="600" y1="404" x2="1200" y2="404" stroke="#3a3833" stroke-opacity=".45" stroke-width="1"/>
+<line x1="600" y1="430" x2="1200" y2="430" stroke="#3a3833" stroke-opacity=".45" stroke-width="1"/>
+<rect x="560" y="0" width="120" height="440" fill="url(#fadeL)"/>
+<text x="64" y="104" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="2.2" fill="#75726a">A SPREADSHEET ENGINE · PLAIN JAVA</text>
+<text x="58" y="222" font-family="'Instrument Serif','Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-style="italic" font-size="124" letter-spacing="-2" fill="#ecebe5">Cellar<tspan fill="#ff6a33" font-style="normal">.</tspan></text>
+<text x="64" y="274" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#aaa79c">Formulas, a dependency graph and live recalculation,</text>
+<text x="64" y="304" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#aaa79c">written from scratch. No libraries at runtime.</text>
+<rect x="64" y="342" width="81" height="28" rx="5" fill="none" stroke="#3a3833"/>
+<text x="77" y="361" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#aaa79c">Java 21</text>
+<rect x="153.3" y="342" width="137" height="28" rx="5" fill="none" stroke="#3a3833"/>
+<text x="166.3" y="361" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#aaa79c">0 dependencies</text>
+<rect x="297.90000000000003" y="342" width="121" height="28" rx="5" fill="none" stroke="#3a3833"/>
+<text x="310.90000000000003" y="361" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#aaa79c">38 functions</text>
+<rect x="426.70000000000005" y="342" width="105" height="28" rx="5" fill="none" stroke="#3a3833"/>
+<text x="439.70000000000005" y="361" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#aaa79c">Tarjan SCC</text>
+<rect x="660" y="52" width="480" height="282" rx="8" fill="#1c1c1a" stroke="#3a3833"/>
+<line x1="660" y1="92" x2="1140" y2="92" stroke="#3a3833"/>
+<text x="676" y="77" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="500" fill="#ecebe5">B1</text>
+<line x1="722" y1="52" x2="722" y2="92" stroke="#2a2926"/>
+<text x="736" y="78" font-family="'Instrument Serif','Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-style="italic" font-size="17" fill="#75726a">fx</text>
+<line x1="762" y1="52" x2="762" y2="92" stroke="#2a2926"/>
+<text class="fx-old" x="778" y="77" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ecebe5">3.40</text>
+<g class="fx-new"><text x="778" y="77" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ecebe5">3.9</text><rect class="fx-cover" x="777" y="60" width="40" height="24" fill="#1c1c1a"/></g>
+<rect class="caret" x="778" y="63" width="1.5" height="18" fill="#ecebe5"/>
+<rect x="661" y="92.5" width="478" height="26" fill="#191917"/>
+<text x="745.0" y="109" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1" fill="#75726a">A</text>
+<text x="900.0" y="109" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1" fill="#75726a">B</text>
+<text x="986" y="109" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1" fill="#75726a">FORMULA</text>
+<line x1="660" y1="118" x2="1140" y2="118" stroke="#3a3833"/>
+<line x1="830" y1="92" x2="830" y2="334" stroke="#2a2926"/>
+<line x1="970" y1="92" x2="970" y2="334" stroke="#2a2926"/>
+<rect class="flash0" x="830.5" y="118.5" width="139" height="35" fill="#4b2a1b"/>
+<text x="676" y="141" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#ecebe5">Price / cup</text>
+<text class="old0" x="956" y="141" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ecebe5">3.40</text>
+<text class="new0" x="956" y="141" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ecebe5">3.90</text>
+<line x1="660" y1="154" x2="1140" y2="154" stroke="#2a2926"/>
+<text x="676" y="177" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#ecebe5">Cups sold</text>
+<text x="956" y="177" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ecebe5">1,029</text>
+<line x1="660" y1="190" x2="1140" y2="190" stroke="#2a2926"/>
+<rect class="flash2" x="830.5" y="190.5" width="139" height="35" fill="#4b2a1b"/>
+<text x="676" y="213" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#ecebe5">Revenue</text>
+<text class="old2" x="956" y="213" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ecebe5">3,498.60</text>
+<text class="new2" x="956" y="213" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ecebe5">4,013.10</text>
+<text x="986" y="213" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#75726a">=B1*B2</text>
+<line x1="660" y1="226" x2="1140" y2="226" stroke="#2a2926"/>
+<text x="676" y="249" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#ecebe5">Bean cost</text>
+<text x="956" y="249" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ecebe5">444.53</text>
+<line x1="660" y1="262" x2="1140" y2="262" stroke="#2a2926"/>
+<rect class="flash4" x="830.5" y="262.5" width="139" height="35" fill="#4b2a1b"/>
+<text x="676" y="285" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#ecebe5">Margin</text>
+<text class="old4" x="956" y="285" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ecebe5">3,054.07</text>
+<text class="new4" x="956" y="285" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ecebe5">3,568.57</text>
+<text x="986" y="285" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#75726a">=B3-B4</text>
+<line x1="660" y1="298" x2="1140" y2="298" stroke="#2a2926"/>
+<rect class="flash5" x="830.5" y="298.5" width="139" height="35" fill="#4b2a1b"/>
+<text x="676" y="321" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#ecebe5">Status</text>
+<text class="old5" x="956" y="321" text-anchor="end" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#ecebe5">steady</text>
+<text class="new5" x="956" y="321" text-anchor="end" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#ecebe5">record week</text>
+<text x="986" y="321" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#75726a">=IF(B5&gt;3500, …)</text>
+<rect x="829.5" y="117.5" width="141" height="37" fill="none" stroke="#ff6a33" stroke-width="2"/>
+<rect x="966" y="150" width="7" height="7" fill="#ff6a33" stroke="#1c1c1a" stroke-width="1.5"/>
+<path class="arc0" d="M854,142.0 C816,150.0 816,194.0 851,204.0" pathLength="1" fill="none" stroke="#ff6a33" stroke-width="1.6" stroke-linecap="round"/>
+<circle class="dot0" cx="854" cy="142.0" r="2.6" fill="#ff6a33"/>
+<path class="head0" d="M845,199.0 L853,205.0 L844,207.5 z" fill="#ff6a33"/>
+<path class="arc2" d="M854,214.0 C816,222.0 816,266.0 851,276.0" pathLength="1" fill="none" stroke="#ff6a33" stroke-width="1.6" stroke-linecap="round"/>
+<circle class="dot2" cx="854" cy="214.0" r="2.6" fill="#ff6a33"/>
+<path class="head2" d="M845,271.0 L853,277.0 L844,279.5 z" fill="#ff6a33"/>
+<path class="arc4" d="M854,286.0 C822,294.0 822,302.0 851,312.0" pathLength="1" fill="none" stroke="#ff6a33" stroke-width="1.6" stroke-linecap="round"/>
+<circle class="dot4" cx="854" cy="286.0" r="2.6" fill="#ff6a33"/>
+<path class="head4" d="M845,307.0 L853,313.0 L844,315.5 z" fill="#ff6a33"/>
+<g class="status"><rect x="660" y="348" width="6" height="6" fill="#ff6a33"/><text x="676" y="356" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#75726a">Recalculated <tspan fill="#aaa79c">4</tspan> cells · <tspan fill="#aaa79c">4</tspan> levels</text></g>
+<g class="status-idle"><rect x="660" y="348" width="6" height="6" fill="#3a3833"/><text x="676" y="356" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#75726a">Ready</text></g>
+</svg>

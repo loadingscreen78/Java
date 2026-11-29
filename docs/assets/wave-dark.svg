@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="Diagram: editing J4 recalculates 22 downstream cells in six levels, in topological order.">
+<title>Diagram: editing J4 recalculates 22 downstream cells in six levels, in topological order.</title>
+<style>
+@keyframes eJ4-C4 { 0% { stroke-dashoffset: 1; } 14.5% { stroke-dashoffset: 1; } 21.5% { stroke-dashoffset: 0; } 84% { stroke-dashoffset: 0; } 84.01% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 1; } }
+@keyframes evJ4-C4 { 0% { opacity: 0; } 14.4% { opacity: 0; } 14.5% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.eJ4-C4 { stroke-dasharray: 1; animation: eJ4-C4 9s infinite ease-in-out, evJ4-C4 9s infinite; }
+@keyframes eJ4-C5 { 0% { stroke-dashoffset: 1; } 14.5% { stroke-dashoffset: 1; } 21.5% { stroke-dashoffset: 0; } 84% { stroke-dashoffset: 0; } 84.01% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 1; } }
+@keyframes evJ4-C5 { 0% { opacity: 0; } 14.4% { opacity: 0; } 14.5% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.eJ4-C5 { stroke-dasharray: 1; animation: eJ4-C5 9s infinite ease-in-out, evJ4-C5 9s infinite; }
+@keyframes eJ4-C6C10 { 0% { stroke-dashoffset: 1; } 14.5% { stroke-dashoffset: 1; } 21.5% { stroke-dashoffset: 0; } 84% { stroke-dashoffset: 0; } 84.01% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 1; } }
+@keyframes evJ4-C6C10 { 0% { opacity: 0; } 14.4% { opacity: 0; } 14.5% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.eJ4-C6C10 { stroke-dasharray: 1; animation: eJ4-C6C10 9s infinite ease-in-out, evJ4-C6C10 9s infinite; }
+@keyframes eC4-E4 { 0% { stroke-dashoffset: 1; } 23% { stroke-dashoffset: 1; } 30% { stroke-dashoffset: 0; } 84% { stroke-dashoffset: 0; } 84.01% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 1; } }
+@keyframes evC4-E4 { 0% { opacity: 0; } 22.9% { opacity: 0; } 23% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.eC4-E4 { stroke-dasharray: 1; animation: eC4-E4 9s infinite ease-in-out, evC4-E4 9s infinite; }
+@keyframes eC5-E5 { 0% { stroke-dashoffset: 1; } 23% { stroke-dashoffset: 1; } 30% { stroke-dashoffset: 0; } 84% { stroke-dashoffset: 0; } 84.01% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 1; } }
+@keyframes evC5-E5 { 0% { opacity: 0; } 22.9% { opacity: 0; } 23% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.eC5-E5 { stroke-dasharray: 1; animation: eC5-E5 9s infinite ease-in-out, evC5-E5 9s infinite; }
+@keyframes eC4-C12 { 0% { stroke-dashoffset: 1; } 23% { stroke-dashoffset: 1; } 30% { stroke-dashoffset: 0; } 84% { stroke-dashoffset: 0; } 84.01% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 1; } }
+@keyframes evC4-C12 { 0% { opacity: 0; } 22.9% { opacity: 0; } 23% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.eC4-C12 { stroke-dasharray: 1; animation: eC4-C12 9s infinite ease-in-out, evC4-C12 9s infinite; }
+@keyframes eC5-C12 { 0% { stroke-dashoffset: 1; } 23% { stroke-dashoffset: 1; } 30% { stroke-dashoffset: 0; } 84% { stroke-dashoffset: 0; } 84.01% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 1; } }
+@keyframes evC5-C12 { 0% { opacity: 0; } 22.9% { opacity: 0; } 23% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.eC5-C12 { stroke-dasharray: 1; animation: eC5-C12 9s infinite ease-in-out, evC5-C12 9s infinite; }
+@keyframes eC6C10-C12 { 0% { stroke-dashoffset: 1; } 23% { stroke-dashoffset: 1; } 30% { stroke-dashoffset: 0; } 84% { stroke-dashoffset: 0; } 84.01% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 1; } }
+@keyframes evC6C10-C12 { 0% { opacity: 0; } 22.9% { opacity: 0; } 23% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.eC6C10-C12 { stroke-dasharray: 1; animation: eC6C10-C12 9s infinite ease-in-out, evC6C10-C12 9s infinite; }
+@keyframes eE4-E12 { 0% { stroke-dashoffset: 1; } 31.5% { stroke-dashoffset: 1; } 38.5% { stroke-dashoffset: 0; } 84% { stroke-dashoffset: 0; } 84.01% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 1; } }
+@keyframes evE4-E12 { 0% { opacity: 0; } 31.4% { opacity: 0; } 31.5% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.eE4-E12 { stroke-dasharray: 1; animation: eE4-E12 9s infinite ease-in-out, evE4-E12 9s infinite; }
+@keyframes eE5-E12 { 0% { stroke-dashoffset: 1; } 31.5% { stroke-dashoffset: 1; } 38.5% { stroke-dashoffset: 0; } 84% { stroke-dashoffset: 0; } 84.01% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 1; } }
+@keyframes evE5-E12 { 0% { opacity: 0; } 31.4% { opacity: 0; } 31.5% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.eE5-E12 { stroke-dasharray: 1; animation: eE5-E12 9s infinite ease-in-out, evE5-E12 9s infinite; }
+@keyframes eC12-E14 { 0% { stroke-dashoffset: 1; } 31.5% { stroke-dashoffset: 1; } 38.5% { stroke-dashoffset: 0; } 84% { stroke-dashoffset: 0; } 84.01% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 1; } }
+@keyframes evC12-E14 { 0% { opacity: 0; } 31.4% { opacity: 0; } 31.5% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.eC12-E14 { stroke-dasharray: 1; animation: eC12-E14 9s infinite ease-in-out, evC12-E14 9s infinite; }
+@keyframes eE12-E14 { 0% { stroke-dashoffset: 1; } 40% { stroke-dashoffset: 1; } 47% { stroke-dashoffset: 0; } 84% { stroke-dashoffset: 0; } 84.01% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 1; } }
+@keyframes evE12-E14 { 0% { opacity: 0; } 39.9% { opacity: 0; } 40% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.eE12-E14 { stroke-dasharray: 1; animation: eE12-E14 9s infinite ease-in-out, evE12-E14 9s infinite; }
+@keyframes eE12-E16 { 0% { stroke-dashoffset: 1; } 40% { stroke-dashoffset: 1; } 47% { stroke-dashoffset: 0; } 84% { stroke-dashoffset: 0; } 84.01% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 1; } }
+@keyframes evE12-E16 { 0% { opacity: 0; } 39.9% { opacity: 0; } 40% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.eE12-E16 { stroke-dasharray: 1; animation: eE12-E16 9s infinite ease-in-out, evE12-E16 9s infinite; }
+@keyframes eE16-B19 { 0% { stroke-dashoffset: 1; } 48.5% { stroke-dashoffset: 1; } 55.5% { stroke-dashoffset: 0; } 84% { stroke-dashoffset: 0; } 84.01% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 1; } }
+@keyframes evE16-B19 { 0% { opacity: 0; } 48.4% { opacity: 0; } 48.5% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.eE16-B19 { stroke-dasharray: 1; animation: eE16-B19 9s infinite ease-in-out, evE16-B19 9s infinite; }
+@keyframes nJ4 { 0% { opacity: 0; } 13.9% { opacity: 0; } 14% { opacity: 1; } 20% { opacity: 0.35; } 82% { opacity: 0.35; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.nJ4 { animation: nJ4 9s infinite ease-out; }
+@keyframes nC4 { 0% { opacity: 0; } 22.4% { opacity: 0; } 22.5% { opacity: 1; } 28.5% { opacity: 0.35; } 82% { opacity: 0.35; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.nC4 { animation: nC4 9s infinite ease-out; }
+@keyframes nC5 { 0% { opacity: 0; } 22.4% { opacity: 0; } 22.5% { opacity: 1; } 28.5% { opacity: 0.35; } 82% { opacity: 0.35; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.nC5 { animation: nC5 9s infinite ease-out; }
+@keyframes nC6C10 { 0% { opacity: 0; } 22.4% { opacity: 0; } 22.5% { opacity: 1; } 28.5% { opacity: 0.35; } 82% { opacity: 0.35; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.nC6C10 { animation: nC6C10 9s infinite ease-out; }
+@keyframes nE4 { 0% { opacity: 0; } 30.9% { opacity: 0; } 31% { opacity: 1; } 37% { opacity: 0.35; } 82% { opacity: 0.35; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.nE4 { animation: nE4 9s infinite ease-out; }
+@keyframes nE5 { 0% { opacity: 0; } 30.9% { opacity: 0; } 31% { opacity: 1; } 37% { opacity: 0.35; } 82% { opacity: 0.35; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.nE5 { animation: nE5 9s infinite ease-out; }
+@keyframes nC12 { 0% { opacity: 0; } 30.9% { opacity: 0; } 31% { opacity: 1; } 37% { opacity: 0.35; } 82% { opacity: 0.35; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.nC12 { animation: nC12 9s infinite ease-out; }
+@keyframes nE12 { 0% { opacity: 0; } 39.4% { opacity: 0; } 39.5% { opacity: 1; } 45.5% { opacity: 0.35; } 82% { opacity: 0.35; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.nE12 { animation: nE12 9s infinite ease-out; }
+@keyframes nE14 { 0% { opacity: 0; } 47.9% { opacity: 0; } 48% { opacity: 1; } 54% { opacity: 0.35; } 82% { opacity: 0.35; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.nE14 { animation: nE14 9s infinite ease-out; }
+@keyframes nE16 { 0% { opacity: 0; } 47.9% { opacity: 0; } 48% { opacity: 1; } 54% { opacity: 0.35; } 82% { opacity: 0.35; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.nE16 { animation: nE16 9s infinite ease-out; }
+@keyframes nB19 { 0% { opacity: 0; } 56.4% { opacity: 0; } 56.5% { opacity: 1; } 62.5% { opacity: 0.35; } 82% { opacity: 0.35; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.nB19 { animation: nB19 9s infinite ease-out; }
+@keyframes l0 { 0% { opacity: 0; } 13.9% { opacity: 0; } 14% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.l0 { animation: l0 9s infinite; }
+@keyframes l1 { 0% { opacity: 0; } 22.4% { opacity: 0; } 22.5% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.l1 { animation: l1 9s infinite; }
+@keyframes l2 { 0% { opacity: 0; } 30.9% { opacity: 0; } 31% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.l2 { animation: l2 9s infinite; }
+@keyframes l3 { 0% { opacity: 0; } 39.4% { opacity: 0; } 39.5% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.l3 { animation: l3 9s infinite; }
+@keyframes l4 { 0% { opacity: 0; } 47.9% { opacity: 0; } 48% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.l4 { animation: l4 9s infinite; }
+@keyframes l5 { 0% { opacity: 0; } 56.4% { opacity: 0; } 56.5% { opacity: 1; } 82% { opacity: 1; } 86% { opacity: 0; } 100% { opacity: 0; } }
+.l5 { animation: l5 9s infinite; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect width="1200" height="430" rx="18" fill="#141413"/>
+<text x="48" y="58" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" letter-spacing="2" fill="#75726a">ONE EDIT, IN DEPENDENCY ORDER</text>
+<text x="48" y="90" font-family="'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#aaa79c">J4 changes. Only the cells downstream of it are touched, and each is evaluated exactly once, after everything it reads.</text>
+<path d="M180,239.0 C208.0,239.0 208.0,175.0 230,175.0" fill="none" stroke="#3a3833" stroke-width="1.3"/>
+<path class="eJ4-C4" d="M180,239.0 C208.0,239.0 208.0,175.0 230,175.0" pathLength="1" fill="none" stroke="#ff6a33" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M180,239.0 C208.0,239.0 208.0,239.0 230,239.0" fill="none" stroke="#3a3833" stroke-width="1.3"/>
+<path class="eJ4-C5" d="M180,239.0 C208.0,239.0 208.0,239.0 230,239.0" pathLength="1" fill="none" stroke="#ff6a33" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M180,239.0 C208.0,239.0 208.0,303.0 230,303.0" fill="none" stroke="#3a3833" stroke-width="1.3"/>
+<path class="eJ4-C6C10" d="M180,239.0 C208.0,239.0 208.0,303.0 230,303.0" pathLength="1" fill="none" stroke="#ff6a33" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M368,175.0 C396.0,175.0 396.0,175.0 418,175.0" fill="none" stroke="#3a3833" stroke-width="1.3"/>
+<path class="eC4-E4" d="M368,175.0 C396.0,175.0 396.0,175.0 418,175.0" pathLength="1" fill="none" stroke="#ff6a33" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M368,239.0 C396.0,239.0 396.0,239.0 418,239.0" fill="none" stroke="#3a3833" stroke-width="1.3"/>
+<path class="eC5-E5" d="M368,239.0 C396.0,239.0 396.0,239.0 418,239.0" pathLength="1" fill="none" stroke="#ff6a33" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M368,175.0 C396.0,175.0 396.0,303.0 418,303.0" fill="none" stroke="#3a3833" stroke-width="1.3"/>
+<path class="eC4-C12" d="M368,175.0 C396.0,175.0 396.0,303.0 418,303.0" pathLength="1" fill="none" stroke="#ff6a33" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M368,239.0 C396.0,239.0 396.0,303.0 418,303.0" fill="none" stroke="#3a3833" stroke-width="1.3"/>
+<path class="eC5-C12" d="M368,239.0 C396.0,239.0 396.0,303.0 418,303.0" pathLength="1" fill="none" stroke="#ff6a33" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M368,303.0 C396.0,303.0 396.0,303.0 418,303.0" fill="none" stroke="#3a3833" stroke-width="1.3"/>
+<path class="eC6C10-C12" d="M368,303.0 C396.0,303.0 396.0,303.0 418,303.0" pathLength="1" fill="none" stroke="#ff6a33" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M556,175.0 C584.0,175.0 584.0,207.0 606,207.0" fill="none" stroke="#3a3833" stroke-width="1.3"/>
+<path class="eE4-E12" d="M556,175.0 C584.0,175.0 584.0,207.0 606,207.0" pathLength="1" fill="none" stroke="#ff6a33" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M556,239.0 C584.0,239.0 584.0,207.0 606,207.0" fill="none" stroke="#3a3833" stroke-width="1.3"/>
+<path class="eE5-E12" d="M556,239.0 C584.0,239.0 584.0,207.0 606,207.0" pathLength="1" fill="none" stroke="#ff6a33" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M556,303.0 C678.0,303.0 678.0,303.0 794,303.0" fill="none" stroke="#3a3833" stroke-width="1.3"/>
+<path class="eC12-E14" d="M556,303.0 C678.0,303.0 678.0,303.0 794,303.0" pathLength="1" fill="none" stroke="#ff6a33" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M744,207.0 C772.0,207.0 772.0,303.0 794,303.0" fill="none" stroke="#3a3833" stroke-width="1.3"/>
+<path class="eE12-E14" d="M744,207.0 C772.0,207.0 772.0,303.0 794,303.0" pathLength="1" fill="none" stroke="#ff6a33" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M744,207.0 C772.0,207.0 772.0,175.0 794,175.0" fill="none" stroke="#3a3833" stroke-width="1.3"/>
+<path class="eE12-E16" d="M744,207.0 C772.0,207.0 772.0,175.0 794,175.0" pathLength="1" fill="none" stroke="#ff6a33" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M932,175.0 C960.0,175.0 960.0,175.0 982,175.0" fill="none" stroke="#3a3833" stroke-width="1.3"/>
+<path class="eE16-B19" d="M932,175.0 C960.0,175.0 960.0,175.0 982,175.0" pathLength="1" fill="none" stroke="#ff6a33" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="48" y="214" width="132" height="50" rx="6" fill="#1c1c1a" stroke="#3a3833"/>
+<rect class="nJ4" x="48" y="214" width="132" height="50" rx="6" fill="#4b2a1b" stroke="#ff6a33" stroke-width="1.5"/>
+<text x="62" y="235" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="500" fill="#ecebe5">J4</text>
+<text x="62" y="252" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#aaa79c">3.40 → 3.90</text>
+<rect x="236" y="150" width="132" height="50" rx="6" fill="#1c1c1a" stroke="#3a3833"/>
+<rect class="nC4" x="236" y="150" width="132" height="50" rx="6" fill="#4b2a1b" stroke="#ff6a33" stroke-width="1.5"/>
+<text x="250" y="171" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="500" fill="#ecebe5">C4</text>
+<text x="250" y="188" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#75726a">=B4*$J$4</text>
+<rect x="236" y="214" width="132" height="50" rx="6" fill="#1c1c1a" stroke="#3a3833"/>
+<rect class="nC5" x="236" y="214" width="132" height="50" rx="6" fill="#4b2a1b" stroke="#ff6a33" stroke-width="1.5"/>
+<text x="250" y="235" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="500" fill="#ecebe5">C5</text>
+<text x="250" y="252" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#75726a">=B5*$J$4</text>
+<rect x="236" y="278" width="132" height="50" rx="6" fill="#1c1c1a" stroke="#3a3833" stroke-dasharray="4 4"/>
+<rect class="nC6C10" x="236" y="278" width="132" height="50" rx="6" fill="#4b2a1b" stroke="#ff6a33" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="250" y="299" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="500" fill="#ecebe5">C6:C10</text>
+<text x="250" y="316" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#75726a">5 more</text>
+<rect x="424" y="150" width="132" height="50" rx="6" fill="#1c1c1a" stroke="#3a3833"/>
+<rect class="nE4" x="424" y="150" width="132" height="50" rx="6" fill="#4b2a1b" stroke="#ff6a33" stroke-width="1.5"/>
+<text x="438" y="171" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="500" fill="#ecebe5">E4</text>
+<text x="438" y="188" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#75726a">=C4-D4</text>
+<rect x="424" y="214" width="132" height="50" rx="6" fill="#1c1c1a" stroke="#3a3833"/>
+<rect class="nE5" x="424" y="214" width="132" height="50" rx="6" fill="#4b2a1b" stroke="#ff6a33" stroke-width="1.5"/>
+<text x="438" y="235" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="500" fill="#ecebe5">E5</text>
+<text x="438" y="252" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#75726a">=C5-D5</text>
+<rect x="424" y="278" width="132" height="50" rx="6" fill="#1c1c1a" stroke="#3a3833"/>
+<rect class="nC12" x="424" y="278" width="132" height="50" rx="6" fill="#4b2a1b" stroke="#ff6a33" stroke-width="1.5"/>
+<text x="438" y="299" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="500" fill="#ecebe5">C12</text>
+<text x="438" y="316" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#75726a">=SUM(C4:C10)</text>
+<rect x="612" y="182" width="132" height="50" rx="6" fill="#1c1c1a" stroke="#3a3833"/>
+<rect class="nE12" x="612" y="182" width="132" height="50" rx="6" fill="#4b2a1b" stroke="#ff6a33" stroke-width="1.5"/>
+<text x="626" y="203" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="500" fill="#ecebe5">E12</text>
+<text x="626" y="220" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#75726a">=SUM(E4:E10)</text>
+<rect x="800" y="278" width="132" height="50" rx="6" fill="#1c1c1a" stroke="#3a3833"/>
+<rect class="nE14" x="800" y="278" width="132" height="50" rx="6" fill="#4b2a1b" stroke="#ff6a33" stroke-width="1.5"/>
+<text x="814" y="299" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="500" fill="#ecebe5">E14</text>
+<text x="814" y="316" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#75726a">=E12/C12*100</text>
+<rect x="800" y="150" width="132" height="50" rx="6" fill="#1c1c1a" stroke="#3a3833"/>
+<rect class="nE16" x="800" y="150" width="132" height="50" rx="6" fill="#4b2a1b" stroke="#ff6a33" stroke-width="1.5"/>
+<text x="814" y="171" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="500" fill="#ecebe5">E16</text>
+<text x="814" y="188" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#75726a">=E12-$J$7</text>
+<rect x="988" y="150" width="132" height="50" rx="6" fill="#1c1c1a" stroke="#3a3833"/>
+<rect class="nB19" x="988" y="150" width="132" height="50" rx="6" fill="#4b2a1b" stroke="#ff6a33" stroke-width="1.5"/>
+<text x="1002" y="171" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="500" fill="#ecebe5">B19</text>
+<text x="1002" y="188" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#75726a">=IF(E16&gt;0, …)</text>
+<line x1="48" y1="350" x2="1120" y2="350" stroke="#3a3833"/>
+<line x1="114.0" y1="345" x2="114.0" y2="355" stroke="#3a3833"/>
+<rect class="l0" x="110.0" y="346" width="8" height="8" fill="#ff6a33"/>
+<text x="114.0" y="378" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#75726a">level 0</text>
+<line x1="302.0" y1="345" x2="302.0" y2="355" stroke="#3a3833"/>
+<rect class="l1" x="298.0" y="346" width="8" height="8" fill="#ff6a33"/>
+<text x="302.0" y="378" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#75726a">level 1</text>
+<line x1="490.0" y1="345" x2="490.0" y2="355" stroke="#3a3833"/>
+<rect class="l2" x="486.0" y="346" width="8" height="8" fill="#ff6a33"/>
+<text x="490.0" y="378" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#75726a">level 2</text>
+<line x1="678.0" y1="345" x2="678.0" y2="355" stroke="#3a3833"/>
+<rect class="l3" x="674.0" y="346" width="8" height="8" fill="#ff6a33"/>
+<text x="678.0" y="378" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#75726a">level 3</text>
+<line x1="866.0" y1="345" x2="866.0" y2="355" stroke="#3a3833"/>
+<rect class="l4" x="862.0" y="346" width="8" height="8" fill="#ff6a33"/>
+<text x="866.0" y="378" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#75726a">level 4</text>
+<line x1="1054.0" y1="345" x2="1054.0" y2="355" stroke="#3a3833"/>
+<rect class="l5" x="1050.0" y="346" width="8" height="8" fill="#ff6a33"/>
+<text x="1054.0" y="378" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#75726a">level 5</text>
+<text x="1152" y="400" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#75726a">22 cells · 6 levels · the other 64 cells are never looked at</text>
+</svg>

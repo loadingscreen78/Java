@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Cellar</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="/app.css">
+  <script src="/theme.js"></script>
+</head>
+<body>
+<div class="app">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="wordmark">Cellar</span>
+      <span class="doc" id="doc-name">sheet.json</span>
+    </div>
+    <div class="tools">
+      <span class="live" id="live" data-state="off" title="Edits sync across every open tab"><i></i><span id="live-label">Connecting</span></span>
+      <span class="sep"></span>
+      <button class="icon" id="btn-undo" title="Undo (Ctrl+Z)" aria-label="Undo" disabled>
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 3.5 2.5 6.5l3 3"/><path d="M2.5 6.5h7a4 4 0 0 1 0 8h-2"/></svg>
+      </button>
+      <button class="icon" id="btn-redo" title="Redo (Ctrl+Y)" aria-label="Redo" disabled>
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 3.5 3 3-3 3"/><path d="M13.5 6.5h-7a4 4 0 0 0 0 8h2"/></svg>
+      </button>
+      <span class="sep"></span>
+      <button class="toggle" id="btn-trace" aria-pressed="true" title="Draw arrows to the cells a formula reads and feeds">Trace</button>
+      <button class="toggle" id="btn-formulas" aria-pressed="false" title="Show formulas instead of results (Ctrl+`)">Formulas</button>
+      <span class="sep"></span>
+      <a class="btn" id="btn-export" href="/api/export.csv" download="cellar.csv">Export CSV</a>
+      <button class="btn" id="btn-reset" title="Put the sample sheet back (undoable)">Reset sample</button>
+      <button class="icon" id="btn-theme" title="Switch between light and dark" aria-label="Switch theme">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="5.25"/><path d="M8 2.75a5.25 5.25 0 0 1 0 10.5z" fill="currentColor" stroke="none"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="formulabar">
+    <div class="namebox" id="namebox">A1</div>
+    <label class="fx" for="fx">fx</label>
+    <div class="fx-field">
+      <div class="fx-mirror" id="mirror" aria-hidden="true"></div>
+      <input id="fx" type="text" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Cell contents">
+    </div>
+  </div>
+
+  <main class="workspace">
+    <div class="scroller" id="scroller" tabindex="0" aria-label="Sheet">
+      <div class="grid" id="grid" role="grid" aria-label="Cells">
+        <div class="overlay" id="overlay" aria-hidden="true">
+          <svg class="traces" id="traces" xmlns="http://www.w3.org/2000/svg"><defs id="trace-defs"></defs><g id="trace-layer"></g></svg>
+          <div id="refboxes"></div>
+          <div class="marquee" id="marquee" hidden></div>
+          <div class="range" id="range" hidden></div>
+          <div class="active" id="active"><i class="handle"></i></div>
+        </div>
+        <input class="editor" id="editor" type="text" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Edit cell" hidden>
+      </div>
+    </div>
+
+    <aside class="inspector" aria-label="Inspector">
+      <nav class="tabs" role="tablist">
+        <button class="tab" role="tab" data-tab="cell" aria-selected="true">Cell</button>
+        <button class="tab" role="tab" data-tab="functions" aria-selected="false">Functions</button>
+        <button class="tab" role="tab" data-tab="keys" aria-selected="false">Keys</button>
+      </nav>
+
+      <section class="panel" id="panel-cell" data-panel="cell" role="tabpanel"></section>
+
+      <section class="panel" id="panel-functions" data-panel="functions" role="tabpanel" hidden>
+        <input class="search" id="fn-search" type="search" placeholder="Search functions" spellcheck="false" autocomplete="off" aria-label="Search functions">
+        <div id="fn-list"></div>
+      </section>
+
+      <section class="panel" id="panel-keys" data-panel="keys" role="tabpanel" hidden>
+        <h4 class="label">Moving</h4>
+        <dl class="keys">
+          <dt>Move</dt><dd><kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd></dd>
+          <dt>Extend selection</dt><dd><kbd>Shift</kbd> + arrows</dd>
+          <dt>Jump to edge of data</dt><dd><kbd>Ctrl</kbd> + arrows</dd>
+          <dt>Select all</dt><dd><kbd>Ctrl</kbd> <kbd>A</kbd></dd>
+        </dl>
+        <h4 class="label">Writing</h4>
+        <dl class="keys">
+          <dt>Edit cell</dt><dd><kbd>Enter</kbd> or <kbd>F2</kbd></dd>
+          <dt>Replace contents</dt><dd>just type</dd>
+          <dt>Commit and move</dt><dd><kbd>Enter</kbd> <kbd>Tab</kbd></dd>
+          <dt>Cancel</dt><dd><kbd>Esc</kbd></dd>
+          <dt>Point at a cell</dt><dd>click while writing <kbd>=</kbd></dd>
+          <dt>Accept suggestion</dt><dd><kbd>Tab</kbd></dd>
+        </dl>
+        <h4 class="label">Changing</h4>
+        <dl class="keys">
+          <dt>Undo · redo</dt><dd><kbd>Ctrl</kbd> <kbd>Z</kbd> · <kbd>Ctrl</kbd> <kbd>Y</kbd></dd>
+          <dt>Copy · cut · paste</dt><dd><kbd>Ctrl</kbd> <kbd>C</kbd> <kbd>X</kbd> <kbd>V</kbd></dd>
+          <dt>Fill down · right</dt><dd><kbd>Ctrl</kbd> <kbd>D</kbd> · <kbd>Ctrl</kbd> <kbd>R</kbd></dd>
+          <dt>Clear</dt><dd><kbd>Delete</kbd></dd>
+          <dt>Show formulas</dt><dd><kbd>Ctrl</kbd> <kbd>`</kbd></dd>
+        </dl>
+        <p class="note">Pasted and filled formulas shift their references. Anchor a column or row with <code>$</code>, as in <code>$J$4</code>.</p>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="statusbar">
+    <span id="stat-sheet"></span>
+    <span class="stat-recalc" id="stat-recalc">Ready</span>
+    <span class="grow"></span>
+    <span id="stat-selection"></span>
+  </footer>
+</div>
+
+<div class="assist" id="assist" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/app.js"></script>
+</body>
+</html>

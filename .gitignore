@@ -1,0 +1,17 @@
+# build output
+target/
+out/
+*.class
+
+# the running app's saved sheet
+cellar-data/
+
+# editors and OS
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.DS_Store
+Thumbs.db
